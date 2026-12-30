@@ -1,0 +1,12 @@
+# Virtuelle Umgebung
+.venv/
+venv/
+
+# Python-Cache
+__pycache__/
+*.py[cod]
+
+# Editor & Betriebssystem
+.DS_Store
+.idea/
+.vscode
