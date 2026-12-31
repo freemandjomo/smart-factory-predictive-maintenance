@@ -18,4 +18,5 @@ df.to_sql("machine_data", conn, if_exists="replace", index=False)
 conn.close()
 
 
+
 print("Fertig! Daten wurden erfolgreich in data/maintenance.db gespeichert.")
